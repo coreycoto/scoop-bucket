@@ -69,6 +69,12 @@ ref is absent. An idempotent rerun also cleans an already-consumed branch left b
 an interrupted older run.
 There is no per-release approval or merge for the repository owner.
 
+## Reviewing Changes
+
+Pull requests targeting `main` run the native Windows x64 and ARM64 jobs.
+Use the results for the current pull request revision. A successful manual
+dispatch on `main` verifies that revision only.
+
 ## Maintaining The Manifest
 
 The automatic receiver owns normal publication. For local review or an
